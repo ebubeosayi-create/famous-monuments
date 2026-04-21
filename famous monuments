@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <title>famous monuments</title>
+    <head>
+        <title>cuisines</title>
+        <style>
+            html{
+                background-color: rgb(255, 0, 0);
+            }
+            h1{  font-family: Verdana, Geneva, Tahoma, sans-serif;
+               font-size:30px; 
+                color: rgb(110, 89, 167);
+                background-color: aqua;
+            }
+            p{
+              color: rgb(0, 0, 0);
+              background-color: rgb(240, 161, 233);
+            }
+    
+            h2{font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+               font-size:30px; 
+               color:rgb(41, 139, 226);}
+        </style>
+     </head>
+</html>
+
+<body>
+<h1>famous monuments</h1>
+<p>Famous monuments are structures built to commemorate people, events, or historical periods, serving as lasting cultural symbols. Iconic examples include the Eiffel Tower (France), Taj Mahal (India), Colosseum (Italy), and Statue of Liberty (USA). They range from ancient, such as Stonehenge, to modern masterpieces. Iconic World Monuments
+    Eiffel Tower (Paris): Built for the 1889 World's Fair, it is a 330-meter wrought-iron structure.
+    Colosseum (Rome): The largest amphitheater ever built, dating back to 70-72 AD.
+    Taj Mahal (India): A massive white marble mausoleum often called a masterpiece of world architecture.
+    Great Wall of China: Over 2,000 years old, spanning over 13,000 miles.
+    Statue of Liberty (New York): Recognized as one of the world's most iconic symbols of freedom.
+    Pyramids of Giza (Egypt): Ancient monumental tombs, representing the peak of ancient Egyptian engineering.
+    Stonehenge (England): A prehistoric monument built over 4,500 years ago.</p>
+
+    <h2>why do we have famous monuments</h2>
+    <p>Famous monuments are built to commemorate significant historical events, honor influential people, and define cultural or national identity. They act as tangible, lasting reminders of the past, creating shared public memory and fostering pride. Furthermore, they express public values, inspire, and serve as landmarks that showcase architectural or artistic achievements.</p>
+</body>
+
+</video>
+<div>
+<p>linking a monument youtube video.</p>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ph9aaxrPMfk?si=nC50hRjwZhnSJRtT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
